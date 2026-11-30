@@ -1,0 +1,6 @@
+id_clientes,nome,telefone,endereco_rua,endereco_numero,endereco_bairro
+1,"Ana Paula Silva","(11) 98765-4321","Rua das Flores",120,Centro
+2,"Bruno Henrique Costa","(19) 99123-4567","Avenida Brasil",450,"Jardim América"
+3,"Carla Mendes Oliveira","(21) 97654-3210","Rua Santo Antônio",88,"Vila Nova"
+4,"Diego Ferreira Santos","(31) 98888-7777","Rua dos Pinheiros",315,"Bela Vista"
+5,"Eduarda Lima Souza","(41) 99999-1111","Avenida Paulista",1020,"Santa Cruz"
